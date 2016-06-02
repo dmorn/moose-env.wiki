@@ -97,8 +97,10 @@ Here I put some things that are hard to remember and we'll have to add them to t
   **HTTP Request**: `GET`   
   **Description**:  
   
-  
-  
+   
+    
+    
+
 * **Route**: `/login`       
   **HTTP Request**: `POST`      
   **Description**:     
