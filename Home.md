@@ -1,6 +1,6 @@
 # Welcome to the moose-env wiki!
 
-## Server/Database Api
+## Database 
 
 ### Temp stuff
 Here I put some things that are hard to remember and we'll have to add them to the documentation  
@@ -14,3 +14,14 @@ Here I put some things that are hard to remember and we'll have to add them to t
 * `type` in `user` can be:
   * 1: User is a normal user
   * 2: User is a Stock taker, i.e. is a superuser
+
+
+## Server API
+
+
+  
+  
+  
+
+  
+	
