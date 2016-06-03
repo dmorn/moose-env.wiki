@@ -178,11 +178,11 @@
   **Example**:           
        
   
-* **Route**: `/purchase/{item_id}`  TODO: add quantity missing!!    
+* **Route**: `/purchase/{item_id}/{quantity}`  
   **Parameters**: json of the item      
   **Returns**: TODO: should return a receipt!     
   **Description**: used to purchase an item       
-  **Example**:           
+  **Example**: `curl -H "Content-Type: application/json" -H "Authorization: Bearer dRBCRdLaRnNGTZGBxhVjYY8f9PM=" -X POST http://localhost:8080/purchase/3/5`          
        
   
 * **Route**: `/purchase_wishlist/{stock_id}`       
