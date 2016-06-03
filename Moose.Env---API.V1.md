@@ -46,7 +46,7 @@
     
   
   
-* **Route**: `/user
+* **Route**: `/user`
   **Parameters**: `GET`   
   **Returns**:      
   **Description**:        
