@@ -1,131 +1,144 @@
-##HTTP Requests  
+##Usage
+
+This Api uses a token based Authorization.   
+Steps to get it work:   
+* Retrive your token with `/login` call. If you don't have an account, please make one with `/register`. This two calls are the only ones that do not require the user to be authenticated.    
+
+* Set the HTTP header field **Authorization** with the value `Bearer your_token`, where your_token is the token retrieved from the step listed above.    
+
+* Set the HTTP header field **Content/Type** with the value `application/json`    
+     
+     
+**Done**! enjoy our Api ;) 
+ 
+##HTTP Requests 
 ###GET  
 
 
 
 * **Route**: `/objects`    
-  **Parameters**: `GET`   
-  **Returns**:      
+  **Parameters**:    
+  **Returns**: array of objects     
   **Description**:        
   **Example**:           
     
   
   
 * **Route**: `/categories`    
-  **Parameters**: `GET`   
-  **Returns**:      
+  **Parameters**:    
+  **Returns**: array of categories     
   **Description**:        
   **Example**:           
     
   
   
 * **Route**: `/groups`    
-  **Parameters**: `GET`   
-  **Returns**:      
+  **Parameters**:    
+  **Returns**: array of groups     
   **Description**:        
   **Example**:           
     
   
   
 * **Route**: `/stocks`    
-  **Parameters**: `GET`   
-  **Returns**:      
+  **Parameters**:    
+  **Returns**:  array of stocks    
   **Description**:        
   **Example**:           
     
   
   
 * **Route**: `/items`    
-  **Parameters**: `GET`   
-  **Returns**:      
+  **Parameters**:    
+  **Returns**: array of items     
   **Description**:        
   **Example**:           
     
   
   
 * **Route**: `/objects/id={object_id}`    
-  **Parameters**: `GET`   
-  **Returns**:      
-  **Description**:        
+  **Parameters**:    
+  **Returns**: array of objects     
+  **Description**: objects with the given object_id       
   **Example**:           
     
   
   
 * **Route**: `/user`     
-  **Parameters**: `GET`   
-  **Returns**:      
-  **Description**:        
+  **Parameters**:    
+  **Returns**: user     
+  **Description**: returns the user connected to the token       
   **Example**:           
     
   
   
 * **Route**: `/objects/cat={category_id}`    
   **Parameters**: `GET`   
-  **Returns**:      
-  **Description**:        
+  **Returns**: array of objects     
+  **Description**: objects with the given category_id       
   **Example**:           
     
   
   
 * **Route**: `/objects/start_cat_id={category_id}`    
-  **Parameters**: `GET`   
+  **Parameters**:   
   **Returns**:      
-  **Description**:        
+  **Description**: gets objects with the given category id. Then takes iteratively every object that has a category as subcategory of the given category (mind blowing stuff here)       
   **Example**:           
     
   
   
 * **Route**: `/items/id={item_id}`    
-  **Parameters**: `GET`   
-  **Returns**:      
-  **Description**:        
+  **Parameters**:    
+  **Returns**:  item    
+  **Description**: item with the given id       
   **Example**:           
     
   
   
 * **Route**: `/items/cat={category_id}`    
-  **Parameters**: `GET`   
-  **Returns**:      
-  **Description**:        
+  **Parameters**:    
+  **Returns**: array of items     
+  **Description**: items with the given category_id       
   **Example**:           
     
   
   
 * **Route**: `/items/start_cat_id={category_id}`    
-  **Parameters**: `GET`   
-  **Returns**:      
-  **Description**:        
+  **Parameters**:    
+  **Returns**:  array of items         
+  **Description**: gets items with the given category id. Then takes iteratively every item that has a category as subcategory of the given category (mind blowing stuff here)       
   **Example**:           
     
   
   
 * **Route**: `/stock/id={stock_id}`    
-  **Parameters**: `GET`   
-  **Returns**:      
+  **Parameters**:    
+  **Returns**: A stock with the give id     
   **Description**:        
   **Example**:           
     
   
   
 * **Route**: `/categories/id={category_id}`    
-  **Parameters**: `GET`   
-  **Returns**:      
+  **Parameters**:    
+  **Returns**: A category with the given id     
   **Description**:        
   **Example**:           
     
   
   
 * **Route**: `/categories/start_id={category_id}`    
-  **Parameters**: `GET`   
-  **Returns**:      
+  **Parameters**:    
+  **Returns**: array of categories with every subcategory (iterative) of the given category     
   **Description**:        
   **Example**:           
     
   
   
 * **Route**: `/categories/parent_id={parent_id}`    
-  **Parameters**: `GET`   
-  **Returns**:      
+  **Parameters**:    
+  **Returns**: array of categories with the given parent_id     
   **Description**:        
   **Example**:           
     
@@ -171,22 +184,22 @@
        
   
 * **Route**: `/object`       
-  **Parameters**: `POST`      
-  **Returns**:      
-  **Description**:        
+  **Parameters**: json object    
+  **Returns**: the object     
+  **Description**: Adds a new object       
   **Example**:           
        
   
 * **Route**: `/item`       
-  **Parameters**:      
-  **Returns**:      
-  **Description**:        
+  **Parameters**: json item     
+  **Returns**: the item     
+  **Description**: adds a new item to the system with `status = 3`. It means that the item has been added to the wishlist.       
   **Example**:           
        
   
 * **Route**: `/purchase/{item_id}/{quantity}`  
   **Parameters**: json of the item      
-  **Returns**: TODO: should return a receipt!     
+  **Returns**: An encripted receipt that the user must keep in order to get his stuff     
   **Description**: used to purchase an item       
   **Example**: `curl -H "Content-Type: application/json" -H "Authorization: Bearer dRBCRdLaRnNGTZGBxhVjYY8f9PM=" -X POST http://localhost:8080/purchase/3/5`          
        
@@ -206,8 +219,8 @@
        
   
 * **Route**: `/category`       
-  **Parameters**: `POST`      
-  **Returns**:      
-  **Description**:        
+  **Parameters**: json category      
+  **Returns**: the category     
+  **Description**: Adds a new cateogry      
   **Example**:           
         
