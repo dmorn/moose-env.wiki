@@ -131,7 +131,7 @@
 
 * **Route**: `/login`       
   **Parameters**: `{"username":string, "password": string}`      
-  **Returns**: `{"token":"Dg32dyCbx2q9hCNF9MrjGkAKQ9Y="}`        
+  **Returns**: `{"token":"dRBCRdLaRnNGTZGBxhVjYY8f9PM="}`        
   **Description**: The token that you need to append to every request in the Authentication header        
   **Example**: `curl -H "Content-Type: application/json" -X POST -d '{"username":"faker", "password": "faker"}' http://localhost:8080/login`           
     
