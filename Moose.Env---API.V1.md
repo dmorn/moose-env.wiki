@@ -1,3 +1,8 @@
+##HTTP Requests  
+##GET  
+
+
+
 * **Route**: `/objects`    
   **Parameters**: `GET`   
   **Returns**:      
@@ -127,7 +132,8 @@
   
    
     
-    
+### POST    
+  
 
 * **Route**: `/login`       
   **Parameters**: `{"username":string, "password": string}`      
