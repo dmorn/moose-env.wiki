@@ -1,5 +1,5 @@
 ##HTTP Requests  
-##GET  
+###GET  
 
 
 
@@ -51,7 +51,7 @@
     
   
   
-* **Route**: `/user`
+* **Route**: `/user`     
   **Parameters**: `GET`   
   **Returns**:      
   **Description**:        
