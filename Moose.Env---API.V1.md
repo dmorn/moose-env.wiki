@@ -227,7 +227,7 @@ Steps to get it work:
     
    
 * **Route**: `/new_item_into_stock/{username}`    
-  **Parameters**: json item
+  **Parameters**: json item       
   **Returns**: user updated    
   **Description**: Use this when a stock taker wants to add a new item directly inside the stock. `username` is the user that brought the item and will get the coins as payment.    
      
