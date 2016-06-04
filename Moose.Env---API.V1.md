@@ -219,13 +219,19 @@ Steps to get it work:
   **Example**: `curl -H "Content-Type: application/json" -H "Authorization: Bearer dRBCRdLaRnNGTZGBxhVjYY8f9PM=" -X POST http://localhost:8080/purchase_wishlist/x`            
        
   
-* **Route**: `/into_stock/{stock_id}`       
+* **Route**: `/put_into_stock/{stock_id}`       
   **Parameters**:        
   **Returns**: `Done`     
   **Description**: Used when the stock taker receives the orderer items and puts them into the stock.       
   **Example**: `curl -H "Content-Type: application/json" -H "Authorization: Bearer dRBCRdLaRnNGTZGBxhVjYY8f9PM=" -X POST http://localhost:8080/into_stock/x`          
-       
-  
+    
+   
+* **Route**: `/new_item_into_stock/{username}`    
+  **Parameters**: json item
+  **Returns**: user updated    
+  **Description**: Use this when a stock taker wants to add a new item directly inside the stock. `username` is the user that brought the item and will get the coins as payment.    
+     
+    
 * **Route**: `/category`       
   **Parameters**: json category      
   **Returns**: the category     
