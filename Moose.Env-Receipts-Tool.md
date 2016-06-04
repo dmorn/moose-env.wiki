@@ -20,17 +20,17 @@ I leave the rsa keys here for now, I now that is not a good practise but for tes
    
 * Run `moose_receipts`   
 `     
-Receipt:         
+  Receipt:         
     
      
-ItemID:			3     
-Name:			Gardena Stock 1       
-Coins:			20     
-Quantity:		5     
-StockID:		2    
-ObjectID:		2    
+  ItemID:			3     
+  Name:			Gardena Stock 1       
+  Coins:			20     
+  Quantity:		5     
+  StockID:		2    
+  ObjectID:		2    
       
-Verify Signature successful    
+  Verify Signature successful    
 `  
 
 
