@@ -108,10 +108,18 @@ Steps to get it work:
   **Parameters**:    
   **Returns**:  array of items         
   **Description**: gets items with the given category id. Then takes iteratively every item that has a category as subcategory of the given category (mind blowing stuff here)       
-  **Example**:           
-    
-  
-  
+  **Example**:   
+   
+   
+   
+* **Route**:  `"/items/{status}/{stock_id}/{start_cat_id}"`     
+  **Parameters**:     
+  **Returns***  array of items    
+  **Description**: gets items with the same logic of `/items/start_cat_id`, but filters the result by status and stock_id     
+  **Example**:    
+        
+     
+     
 * **Route**: `/stock/id={stock_id}`    
   **Parameters**:    
   **Returns**: A stock with the give id     
