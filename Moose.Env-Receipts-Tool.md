@@ -19,7 +19,7 @@ I leave the rsa keys here for now, I now that is not a good practise but for tes
 **Put this inside source.json**   
    
 * Run `moose_receipts`   
-`     
+     
   Receipt:         
     
      
@@ -31,7 +31,7 @@ I leave the rsa keys here for now, I now that is not a good practise but for tes
   ObjectID:		2    
       
   Verify Signature successful    
-`  
+ 
 
 
     
