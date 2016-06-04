@@ -9,7 +9,7 @@ I leave the rsa keys here for now, I now that is not a good practise but for tes
 * When a user receives a receipt, he has to copy the whole json and bring it to the stock_taker when he wants to get this stuff
 * The stock taker has to put the json inside `source.json` and run `moose_receipts`
     
-* The item will be desripted and you'll see if the signature is accepted    
+* The item will be decripted and you'll see if the signature is accepted    
     
 ### Example   
   
