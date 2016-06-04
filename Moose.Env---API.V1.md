@@ -207,7 +207,7 @@ Steps to get it work:
   
 * **Route**: `/purchase/{item_id}/{quantity}`  
   **Parameters**: json of the item      
-  **Returns**: An encripted receipt that the user must keep in order to get his stuff     
+  **Returns**: **A QR Image that the user can print/save and bring as receipt to the stock_taker**     
   **Description**: used to purchase an item       
   **Example**: `curl -H "Content-Type: application/json" -H "Authorization: Bearer dRBCRdLaRnNGTZGBxhVjYY8f9PM=" -X POST http://localhost:8080/purchase/3/5`          
        
