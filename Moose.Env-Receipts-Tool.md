@@ -32,7 +32,3 @@ I leave the rsa keys here for now, I now that is not a good practise but for tes
   ObjectID:		2   
    
   Verify Signature successful   
- 
-
-
-    ![hallo](file:///Users/danielmorandini/Desktop/Screen%20Shot%202016-06-05%20at%2018.44.42.png)
