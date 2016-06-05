@@ -1,7 +1,5 @@
 # Welcome to the moose-env wiki!
 
-## Database 
-
 ### Temp stuff
 Here I put some things that are hard to remember and we'll have to add them to the documentation  
 
