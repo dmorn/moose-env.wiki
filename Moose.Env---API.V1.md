@@ -212,10 +212,10 @@ Steps to get it work:
   **Example**: `curl -H "Content-Type: application/json" -H "Authorization: Bearer dRBCRdLaRnNGTZGBxhVjYY8f9PM=" -X POST http://localhost:8080/purchase/3/5`          
        
   
-* **Route**: `/purchase_wishlist/{stock_id}`       
+* **Route**: `/purchase_from_wishlist/{stock_id}/{item_id}`       
   **Parameters**:       
   **Returns**: `Done`     
-  **Description**: Used from a stock taker to buy the items that are in the wishlist of his own stock. Only Stock Takers can perform this operation and only if they own the stock with the required stock_id              
+  **Description**: Used from a stock taker to buy the item that is in the wishlist of his own stock. Only Stock Takers can perform this operation and only if they own the stock with the required stock_id              
   **Example**: `curl -H "Content-Type: application/json" -H "Authorization: Bearer dRBCRdLaRnNGTZGBxhVjYY8f9PM=" -X POST http://localhost:8080/purchase_wishlist/x`            
        
   
@@ -236,5 +236,12 @@ Steps to get it work:
   **Parameters**: json category      
   **Returns**: the category     
   **Description**: Adds a new cateogry      
-  **Example**:           
+  **Example**:     
+    
+    
+* **Route**: `/stock`       
+  **Parameters**: json stock      
+  **Returns**: the stock     
+  **Description**: Adds a new stock      
+  **Example**:        
         
