@@ -1,0 +1,2 @@
+# Main usage:
+after logging in, the user can scroll through the elements listed on the screen using the up/down arrow keys, or scroll by 10 elements or to the end/top of the elements using the left/right arrow buttons.
