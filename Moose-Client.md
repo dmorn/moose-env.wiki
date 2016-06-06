@@ -19,3 +19,4 @@ The user can buy an item when inside the item page, by clicking the Buy "button"
 
 ### Buying process
 If there are enough items in stock and the user has enough credits, the process is successfull and a reciept-qr-code is generated and stored locally, which can then be used when retrieving the item from the stocktaker to verify the order.
+If the user has not enough credits or there are not enough items in stock, an error message is printed and the user gets redirected back.
