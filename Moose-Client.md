@@ -20,3 +20,8 @@ The user can buy an item when inside the item page, by clicking the Buy "button"
 ### Buying process
 If there are enough items in stock and the user has enough credits, the process is successfull and a reciept-qr-code is generated and stored locally, which can then be used when retrieving the item from the stocktaker to verify the order.
 If the user has not enough credits or there are not enough items in stock, an error message is printed and the user gets redirected back.
+
+# Stocktaker actions:
+Some functions are accessible by the stocktaker only, which are as follows:
+Taking items from the wishlist in order to order them and later on take them from the pending orders to the stock when they are in stock.
+A stocktaker can also add other users/stocktakers.
