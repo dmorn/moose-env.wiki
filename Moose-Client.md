@@ -13,3 +13,9 @@ The user can then scroll through them and show their subcategories, if there are
 If there are no subcategories, the user is asked if he wants to use the currently selected category.
 Otherwise the selection is done by pressing the TAB button again.
 
+# The item page:
+When an item is selected, its details are shown in the item page. If the user presses enter while on the description, a popup window appears, in order to show even long description texts.
+The user can buy an item when inside the item page, by clicking the Buy "button".
+
+### Buying process
+If there are enough items in stock and the user has enough credits, the process is successfull and a reciept-qr-code is generated and stored locally, which can then be used when retrieving the item from the stocktaker to verify the order.
