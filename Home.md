@@ -5,13 +5,13 @@
 **Brief explanation of the main concepts of our environment:**    
    
 * Users are divided into two categories: normal users and stock takers.   
-**Stock takers**
+  **Stock takers**
   * They can add items into the stock, create new users, give other users the "stock taker" power, make orders, add and withdraw money from other user's balance.
   
-**Everyone can**
-  * Add items to the wishlist
-  * Browse items in many different ways (filtering them by category for example)
-  * Buy Items
+  **Everyone can**
+    * Add items to the wishlist
+    * Browse items in many different ways (filtering them by category for example)
+    * Buy Items
   
    
 * When you buy an item:   
