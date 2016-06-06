@@ -1,2 +1,15 @@
 # Main usage:
-after logging in, the user can scroll through the elements listed on the screen using the up/down arrow keys, or scroll by 10 elements or to the end/top of the elements using the left/right arrow buttons.
+## Moving through items
+The user can scroll through the elements listed on the screen using the up/down arrow keys, or scroll by 10 elements or to the end/top of the elements using the left/right arrow buttons.
+If the desired element is reached, its function can be executed by pressing the enter button.
+
+# Items list:
+## General:
+The items list shows all items of all types. Scrolling through them is done like explained before.
+
+### Filtering by category:
+When the TAB button is pressed while the user is inside the Item List, a List to select categories appears.
+The user can then scroll through them and show their subcategories, if there are any, by using the enter key.
+If there are no subcategories, the user is asked if he wants to use the currently selected category.
+Otherwise the selection is done by pressing the TAB button again.
+
