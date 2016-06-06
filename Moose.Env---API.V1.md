@@ -2,7 +2,7 @@
 
 This Api uses a token based Authorization.   
 Steps to get it work:   
-* Retrive your token with `/login` call. If you don't have an account, please make one with `/register`. This two calls are the only ones that do not require the user to be authenticated.    
+* Retrive your token with `/login` call. If you don't have an account, please contact a stock taker that will registirer you.    
 
 * Set the HTTP header field **Authorization** with the value `Bearer your_token`, where your_token is the token retrieved from the step listed above.    
 
